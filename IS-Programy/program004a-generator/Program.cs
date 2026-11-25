@@ -58,6 +58,8 @@ while(again.ToLower() == "a" )
     int positiveNumbs = 0;
     int negativeNumbs = 0;
     int zeros = 0;
+    int evenNumbs = 0;
+    int oddNumbs = 0;
 
     // Generování náhodných čísel a jejich uložení do pole
     Console.WriteLine("Vygenerovaná pseudonáhodná čísla: ");
@@ -74,14 +76,19 @@ while(again.ToLower() == "a" )
             zeros++;
          */
 
-        // efektivněji    
+        // záporná, kladná nebo nuly - efektivněji    
         if(myRandNumbs[i] < 0)
             negativeNumbs++;
         else if(myRandNumbs[i] > 0)
             positiveNumbs++;
         else
-            zeros++;        
+            zeros++;
 
+        // sudá nebo lichá
+        if(myRandNumbs[i]  % 2 == 0)
+            evenNumbs++;
+        else
+            oddNumbs++;    
     }
 
     Console.WriteLine();
@@ -89,6 +96,9 @@ while(again.ToLower() == "a" )
     Console.WriteLine($"Počet záporných čísel: {negativeNumbs}");
     Console.WriteLine($"Počet kladných čísel: {positiveNumbs}");
     Console.WriteLine($"Počet nul: {zeros}");
+    Console.WriteLine("=============================");
+    Console.WriteLine($"Počet sudých čísel: {evenNumbs}");
+    Console.WriteLine($"Počet lichých čísel: {oddNumbs}");
     Console.WriteLine("=============================");
 
 
