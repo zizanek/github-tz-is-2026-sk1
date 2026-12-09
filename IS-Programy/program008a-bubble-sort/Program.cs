@@ -1,4 +1,6 @@
-﻿string again = "a";
+﻿using System.Diagnostics;
+
+string again = "a";
 
 // Řídící cyklus programu
 // ToLower() převede vstup na malá písmena, takže program pokračuje při zadání "a" i "A"  
@@ -63,8 +65,49 @@ while(again.ToLower() == "a" )
         Console.Write($"{myRandNumbs[i]}; ");
     }
 
+    // =====================================
+    // Seřazení pole pomocí Bubble sortu
+    // =====================================
 
+    // Proměnné pro analýzu toho algoritmu
+    long numberCompare = 0; // Počet porovnání dvou prvků
+    long numberChange = 0;  // Počet provedených výměn (prohození prvků)
 
+    // Stopky pro změření reálného času řazení   
+    // musíme použít using System.Diagnostics;
+    Stopwatch myStopwatch = new Stopwatch();
+    myStopwatch.Start();
+
+    // Vnější cyklus: určuje počet průchodů polem (pro n prvků stačí n-1 průchodů)
+    for(int i = 0; i < n - 1; i++)
+    {
+        // Vnitřní cyklus: porovnává sousední prvky a "nejvetší/nejmenší" probublává na konec
+        // Neprocházíme již seřazené prvky ("- i")
+        for(int j = 0; j < n - 1 - i; j++)
+        {
+            // Pokud je levý prvek větší/menší než pravý, prohodíme je
+            if(myRandNumbs[j] > myRandNumbs[j+1])
+            {
+                // Prohození hodnot pomocí pomocné proměnné (tzv. trojúhelníková výměna)
+                int tmp = myRandNumbs[j+1];
+                myRandNumbs[j+1] = myRandNumbs[j];
+                myRandNumbs[j] = tmp;
+
+            }
+        }
+    }
+
+    myStopwatch.Stop();
+    // Výpis seřazeného pole
+    Console.WriteLine();
+    Console.WriteLine();
+    Console.WriteLine("=======================================================");
+    Console.WriteLine("Seřazená čísla pomocí algoritmu Bubble sort: ");
+    for(int i = 0; i < n; i++)
+    {
+        Console.Write($"{myRandNumbs[i]}; ");
+    }
+    
 
 
     // Dotaz směrem k uživateli na opakování
