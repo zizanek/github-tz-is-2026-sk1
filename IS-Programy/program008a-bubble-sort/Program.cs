@@ -78,6 +78,12 @@ while(again.ToLower() == "a" )
     Stopwatch myStopwatch = new Stopwatch();
     myStopwatch.Start();
 
+    Console.WriteLine();
+    Console.WriteLine("=======================================================");
+    Console.WriteLine("Provádím řazení pole pomocí Bubble sort algoritmu...");
+    Console.WriteLine("=======================================================");
+    Console.WriteLine();
+
     // Vnější cyklus: určuje počet průchodů polem (pro n prvků stačí n-1 průchodů)
     for(int i = 0; i < n - 1; i++)
     {
@@ -85,6 +91,8 @@ while(again.ToLower() == "a" )
         // Neprocházíme již seřazené prvky ("- i")
         for(int j = 0; j < n - 1 - i; j++)
         {
+            numberCompare++; // Započítáme každé porovnání dvou prvků
+
             // Pokud je levý prvek větší/menší než pravý, prohodíme je
             if(myRandNumbs[j] > myRandNumbs[j+1])
             {
@@ -93,11 +101,14 @@ while(again.ToLower() == "a" )
                 myRandNumbs[j+1] = myRandNumbs[j];
                 myRandNumbs[j] = tmp;
 
+                numberChange++; // Započítáme provedenou výměnu
+
             }
         }
     }
 
     myStopwatch.Stop();
+    
     // Výpis seřazeného pole
     Console.WriteLine();
     Console.WriteLine();
@@ -108,6 +119,18 @@ while(again.ToLower() == "a" )
         Console.Write($"{myRandNumbs[i]}; ");
     }
     
+
+    // Výpis výsledků analýzy algoritmu
+    // Výpis seřazeného pole
+    Console.WriteLine();
+    Console.WriteLine();
+    Console.WriteLine("=======================================================");
+    Console.WriteLine("Analýza algoritmu Bubble sort:");
+    Console.WriteLine($"Počet porovnání: {numberCompare}");
+    Console.WriteLine($"Počet výměn: {numberChange}");
+    Console.WriteLine($"Čas potřebný na seřazení: {myStopwatch.Elapsed}");
+    Console.WriteLine("=======================================================");
+
 
 
     // Dotaz směrem k uživateli na opakování
