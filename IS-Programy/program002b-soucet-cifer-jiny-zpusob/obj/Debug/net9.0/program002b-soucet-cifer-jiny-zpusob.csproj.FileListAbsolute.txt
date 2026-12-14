@@ -1,0 +1,15 @@
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\bin\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.exe
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\bin\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.deps.json
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\bin\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.runtimeconfig.json
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\bin\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.dll
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\bin\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.pdb
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.AssemblyInfoInputs.cache
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.AssemblyInfo.cs
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.csproj.CoreCompileInputs.cache
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.sourcelink.json
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.dll
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\refint\program002b-soucet-cifer-jiny-zpusob.dll
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.pdb
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\program002b-soucet-cifer-jiny-zpusob.genruntimeconfig.cache
+C:\aaa\Csharp\github-tz-is-2026-sk1\IS-Programy\program002b-soucet-cifer-jiny-zpusob\obj\Debug\net9.0\ref\program002b-soucet-cifer-jiny-zpusob.dll
