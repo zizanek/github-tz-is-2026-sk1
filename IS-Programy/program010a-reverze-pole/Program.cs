@@ -78,6 +78,7 @@ while (again.ToLower() == "a")
         myRandNumbs[n - 1 - i] = tmp;            // Uložení zálohy na odpovídající pozici vpravo
     }
 
+
     // Výpis pole po provedení reverze
     Console.WriteLine();
     Console.WriteLine();
